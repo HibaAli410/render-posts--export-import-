@@ -1,0 +1,24 @@
+.container {
+    width: 70%;
+    background-color:#A36D90 ;
+    margin:0px auto;
+    padding: 10px;
+
+}
+.container > div:nth-child(1) h1 {
+    color: #d5e1f0;;
+    padding: 10px;
+}
+.container > div:nth-child(2) {
+    color: #1b3a60;;
+    font-size: x-large;
+    padding: 10px;
+}
+.container > div:nth-child(3) {
+    color:#EDAAA8;
+    font-size: x-large;
+    padding: 10px;
+}
+ul li {
+    color: #fbfbfb;
+}
